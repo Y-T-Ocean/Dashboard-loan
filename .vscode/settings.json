@@ -1,0 +1,23 @@
+{
+  "typescript.preferences.includePackageJsonAutoImports": "on",
+  "typescript.suggest.autoImports": true,
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "css.validate": false,
+  "scss.validate": false,
+  "less.validate": false,
+  "emmet.includeLanguages": {
+    "javascript": "javascriptreact",
+    "typescript": "typescriptreact"
+  },
+  "files.associations": {
+    "*.css": "tailwindcss"
+  },
+  "editor.quickSuggestions": {
+    "strings": true
+  },
+  "tailwindCSS.experimental.classRegex": [
+    "class:\\s*?[\"'`]([^\"'`]*).*?[\"'`]",
+    "className:\\s*?[\"'`]([^\"'`]*).*?[\"'`]",
+    "(?:enter|leave)(?:From|To)?=\\s*?[\"'`]([^\"'`]*).*?[\"'`]"
+  ]
+}
